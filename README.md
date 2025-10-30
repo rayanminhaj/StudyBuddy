@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="https://github.com/rayanminhaj/StudyBuddy/blob/master/study_buddy_preview.png" alt="StudyBuddy Preview" width="800"/>
+</p>
+
 # StudyBuddy
 
 StudyBuddy is a Python-based study planner designed to help students organize and manage their workload more effectively.  
